@@ -1,0 +1,8 @@
+RULES.txt
+competition.yaml
+kit.json
+cli/
+harness/
+bundle.tar.gz
+prompt.txt
+__pycache__/
